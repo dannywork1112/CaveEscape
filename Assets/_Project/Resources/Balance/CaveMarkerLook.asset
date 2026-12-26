@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d0b3f3d3aa5cb68de1ccee314d05958, type: 3}
+  m_Name: CaveMarkerLook
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.CaveMarkerLook
+  PillarWidth: 0.06
+  Emission: 2
+  GemHeight: 1
+  GemTilt: 35
+  GemYaw: 45
+  SpinSpeed: 90
+  BobSpeed: 2
+  BobHeight: 0.08
+  GlowHeight: 1.2
+  GlowRange: 7
+  GlowIntensity: 2.2
+  MapWidth: 288
+  MapHeight: 216
+  MapMargin: 36
+  MapFrame: 10
+  SliceHeight: 1
+  RefreshInterval: 0.6
+  RevealRadius: 9
+  UnseenColor: {r: 0.10196078431372549, g: 0.10196078431372549, b: 0.12549019607843137, a: 1}
+  OpenColor: {r: 0.5882352941176471, g: 0.596078431372549, b: 0.6274509803921569, a: 1}
+  FoundColor: {r: 0.3, g: 0.85, b: 0.4, a: 1}
+  FoundDotSize: 8
+  TargetSize: 40
+  TargetPulseSize: 6
+  TargetPulseSpeed: 6
+  PlayerColor: {r: 1, g: 1, b: 1, a: 1}
+  PlayerTipColor: {r: 1, g: 0.3, b: 0.3, a: 1}
+  PlayerMarkSize: 6
+  Clue:
+    Color: {r: 1, g: 0.85, b: 0.15, a: 1}
+    Size: 0.3
+    PillarHeight: 3
+    MapRingColor: {r: 1, g: 0.85, b: 0.1, a: 0.35}
+  Exit:
+    Color: {r: 1, g: 0.55, b: 0.1, a: 1}
+    Size: 0.35
+    PillarHeight: 4
+    MapRingColor: {r: 1, g: 0.5, b: 0.1, a: 0.35}

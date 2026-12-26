@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21fdc116209d76cfa74f0de6f0c753c1, type: 3}
+  m_Name: VacuumRules
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.VacuumRules
+  CaptureBurst: 0.2
+  MinGathered: 30
+  GatherFactor: 0.5
+  FollowFactor: 0.3
+  FollowRange: {x: 4, y: 30}
+  PullBaseSpeed: 3
+  PullSpeedPerMeter: 4
+  HoldSpeedRatio: 0.15
+  PullAngularDamping: 2
+  EnterSpeed: 4
+  SightStep: 0.25
+  SightMargin: 0.3
+  MaxRangeOutlines: 400
+  BlowBurst: 0.1
+  BlowSpeedRange: {x: 0.8, y: 1.2}
+  BlowJitter: 0.08
+  BlowSpinRange: {x: 1, y: 5}
+  CaptureWakeMargin: 1.5
+  LetGoSpeedKeep: 0.25
+  ReleasePerFrame: 100
+  ReleaseTime: 0.4
+  SeparateIterations: 10
+  SeparateGap: 1.15
+  SeparatePush: 0.7

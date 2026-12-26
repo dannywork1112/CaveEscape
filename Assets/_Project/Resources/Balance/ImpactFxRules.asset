@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 38164e65c31838388e9d3fb6946ef542, type: 3}
+  m_Name: ImpactFxRules
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.ImpactFxRules
+  BigHitWindow: 0.6
+  ChainHitTime: 0.18
+  ChainHitMin: 0.25
+  BlockedVolume: 0.9
+  HitPitch: {x: 0.92, y: 1.08}
+  HitSpatial: 0.7
+  BlockedSparks: 18
+  BlockedSparkSpeed: 6
+  BlockedTrauma: 0.1
+  BlockedTraumaCap: 0.25
+  BlockedKick: 0.25
+  FullWeightCount: 200
+  HitVolume: {x: 0.65, y: 0.35}
+  HeavyPitchDrop: 0.25
+  BoomFrom: 60
+  BoomVolume: {x: 0.5, y: 0.5}
+  BoomPitch: {x: 0.95, y: 1.05}
+  BoomPitchDrop: 0.2
+  BoomSpatial: 0.4
+  ChipsPerCount: 1.4
+  ChipsChainRatio: 0.4
+  ChipsBigMultiplier: 2
+  ChipsMin: 3
+  ChipsMax: 90
+  DustBase: 3
+  CountPerDust: 6
+  DustMax: 14
+  DustBigMax: 30
+  SparkFromTier: 2
+  BigSparks: 20
+  SparkSpeed: 4.5
+  KickPower: {x: 0.15, y: 0.25}
+  TraumaBase: 0.04
+  TraumaPerCount: 0.0008
+  TraumaPerTier: 0.008
+  TraumaRange: {x: 0.04, y: 0.14}
+  TraumaCap: 0.16
+  RubbleFrom: 90
+  RubblePerCount: 0.35
+  RubbleRate: {x: 8, y: 40}
+  RubbleTime: {x: 0.7, y: 1.3}
+  BigTrauma: 0.55
+  BigKick: 1.6
+  BigRubbleRate: 80
+  BigRubbleTime: 1.8
+  BigRingColor: {r: 1, g: 0.9, b: 0.6, a: 1}

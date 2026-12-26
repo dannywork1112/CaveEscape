@@ -1,0 +1,292 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d332bf92f204570aacc8446e17f130e7, type: 3}
+  m_Name: WeaponUpgradeTable
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.WeaponUpgradeTable
+  CostGrowth: 2
+  PushAtMax: 0.6
+  MinAttackInterval: 0.03
+  MinComboNeed: 5
+  Weapons:
+  - Weapon: {fileID: 11400000, guid: 23b1f48cc74840b7a2f9511fe840eeb1, type: 2}
+    StrengthBase: 0
+    StrengthGain: 10
+  - Weapon: {fileID: 11400000, guid: bcd12ad3d65a4790b5c69f83db48554c, type: 2}
+    StrengthBase: 4
+    StrengthGain: 15
+  - Weapon: {fileID: 11400000, guid: a7a5aeb89ba44f0890f41d42af2debc6, type: 2}
+    StrengthBase: 6
+    StrengthGain: 12
+  - Weapon: {fileID: 11400000, guid: 079baf07d4a6d2006c9a8422d8de551d, type: 2}
+    StrengthBase: 8
+    StrengthGain: 12
+  Items:
+  - Weapon: {fileID: 11400000, guid: 23b1f48cc74840b7a2f9511fe840eeb1, type: 2}
+    Kind: 0
+    NameKey: item.fist.speed
+    Max: 5
+    BaseCost: 800
+    Clue: 0
+    Requires: -1
+    BaseValue: 0
+    PerLevel: 0.1
+    FormatKey: item.fist.speed.format
+  - Weapon: {fileID: 11400000, guid: 23b1f48cc74840b7a2f9511fe840eeb1, type: 2}
+    Kind: 1
+    NameKey: item.fist.blocks
+    Max: 3
+    BaseCost: 600
+    Clue: 0
+    Requires: -1
+    BaseValue: 0
+    PerLevel: 1
+    FormatKey: item.fist.blocks.format
+  - Weapon: {fileID: 11400000, guid: 23b1f48cc74840b7a2f9511fe840eeb1, type: 2}
+    Kind: 11
+    NameKey: item.fist.rage_unlock
+    Max: 1
+    BaseCost: 1000
+    Clue: 1
+    Requires: -1
+    BaseValue: 0
+    PerLevel: 0
+    FormatKey: 
+  - Weapon: {fileID: 11400000, guid: 23b1f48cc74840b7a2f9511fe840eeb1, type: 2}
+    Kind: 5
+    NameKey: item.fist.range
+    Max: 1
+    BaseCost: 3000
+    Clue: 3
+    Requires: -1
+    BaseValue: 0
+    PerLevel: 0.3
+    FormatKey: item.fist.range.format
+  - Weapon: {fileID: 11400000, guid: 23b1f48cc74840b7a2f9511fe840eeb1, type: 2}
+    Kind: 4
+    NameKey: item.fist.rage_time
+    Max: 1
+    BaseCost: 3000
+    Clue: 3
+    Requires: 11
+    BaseValue: 5
+    PerLevel: 2
+    FormatKey: item.fist.rage_time.format
+  - Weapon: {fileID: 11400000, guid: 23b1f48cc74840b7a2f9511fe840eeb1, type: 2}
+    Kind: 3
+    NameKey: item.fist.rage_need
+    Max: 1
+    BaseCost: 3000
+    Clue: 5
+    Requires: 11
+    BaseValue: 30
+    PerLevel: -5
+    FormatKey: item.fist.rage_need.format
+  - Weapon: {fileID: 11400000, guid: 23b1f48cc74840b7a2f9511fe840eeb1, type: 2}
+    Kind: 2
+    NameKey: item.fist.layers
+    Max: 1
+    BaseCost: 6000
+    Clue: 7
+    Requires: -1
+    BaseValue: 0
+    PerLevel: 1
+    FormatKey: item.fist.layers.format
+  - Weapon: {fileID: 11400000, guid: bcd12ad3d65a4790b5c69f83db48554c, type: 2}
+    Kind: 0
+    NameKey: item.hammer.speed
+    Max: 5
+    BaseCost: 800
+    Clue: 0
+    Requires: -1
+    BaseValue: 0
+    PerLevel: 0.1
+    FormatKey: item.hammer.speed.format
+  - Weapon: {fileID: 11400000, guid: bcd12ad3d65a4790b5c69f83db48554c, type: 2}
+    Kind: 1
+    NameKey: item.hammer.blocks
+    Max: 3
+    BaseCost: 600
+    Clue: 0
+    Requires: -1
+    BaseValue: 0
+    PerLevel: 1
+    FormatKey: item.hammer.blocks.format
+  - Weapon: {fileID: 11400000, guid: bcd12ad3d65a4790b5c69f83db48554c, type: 2}
+    Kind: 12
+    NameKey: item.hammer.strong_unlock
+    Max: 1
+    BaseCost: 2500
+    Clue: 2
+    Requires: -1
+    BaseValue: 0
+    PerLevel: 0
+    FormatKey: 
+  - Weapon: {fileID: 11400000, guid: bcd12ad3d65a4790b5c69f83db48554c, type: 2}
+    Kind: 13
+    NameKey: item.hammer.super_unlock
+    Max: 1
+    BaseCost: 6000
+    Clue: 5
+    Requires: 12
+    BaseValue: 0
+    PerLevel: 0
+    FormatKey: 
+  - Weapon: {fileID: 11400000, guid: bcd12ad3d65a4790b5c69f83db48554c, type: 2}
+    Kind: 6
+    NameKey: item.hammer.charge_move
+    Max: 4
+    BaseCost: 3000
+    Clue: 4
+    Requires: 12
+    BaseValue: 0.2
+    PerLevel: 0.1
+    FormatKey: item.hammer.charge_move.format
+  - Weapon: {fileID: 11400000, guid: bcd12ad3d65a4790b5c69f83db48554c, type: 2}
+    Kind: 7
+    NameKey: item.hammer.charge_time
+    Max: 2
+    BaseCost: 3000
+    Clue: 4
+    Requires: 12
+    BaseValue: 2.5
+    PerLevel: -0.25
+    FormatKey: item.hammer.charge_time.format
+  - Weapon: {fileID: 11400000, guid: bcd12ad3d65a4790b5c69f83db48554c, type: 2}
+    Kind: 2
+    NameKey: item.hammer.layers
+    Max: 1
+    BaseCost: 6000
+    Clue: 8
+    Requires: -1
+    BaseValue: 0
+    PerLevel: 1
+    FormatKey: item.hammer.layers.format
+  - Weapon: {fileID: 11400000, guid: a7a5aeb89ba44f0890f41d42af2debc6, type: 2}
+    Kind: 0
+    NameKey: item.pickaxe.speed
+    Max: 5
+    BaseCost: 800
+    Clue: 0
+    Requires: -1
+    BaseValue: 0
+    PerLevel: 0.1
+    FormatKey: item.pickaxe.speed.format
+  - Weapon: {fileID: 11400000, guid: a7a5aeb89ba44f0890f41d42af2debc6, type: 2}
+    Kind: 1
+    NameKey: item.pickaxe.blocks
+    Max: 2
+    BaseCost: 1500
+    Clue: 0
+    Requires: -1
+    BaseValue: 0
+    PerLevel: 1
+    FormatKey: item.pickaxe.blocks.format
+  - Weapon: {fileID: 11400000, guid: a7a5aeb89ba44f0890f41d42af2debc6, type: 2}
+    Kind: 8
+    NameKey: item.pickaxe.chain_unlock
+    Max: 1
+    BaseCost: 4000
+    Clue: 6
+    Requires: -1
+    BaseValue: 0
+    PerLevel: 0
+    FormatKey: 
+  - Weapon: {fileID: 11400000, guid: a7a5aeb89ba44f0890f41d42af2debc6, type: 2}
+    Kind: 5
+    NameKey: item.pickaxe.range
+    Max: 1
+    BaseCost: 3000
+    Clue: 7
+    Requires: -1
+    BaseValue: 0
+    PerLevel: 0.3
+    FormatKey: item.pickaxe.range.format
+  - Weapon: {fileID: 11400000, guid: a7a5aeb89ba44f0890f41d42af2debc6, type: 2}
+    Kind: 9
+    NameKey: item.pickaxe.chain_max
+    Max: 2
+    BaseCost: 4000
+    Clue: 8
+    Requires: 8
+    BaseValue: 12
+    PerLevel: 6
+    FormatKey: item.pickaxe.chain_max.format
+  - Weapon: {fileID: 11400000, guid: a7a5aeb89ba44f0890f41d42af2debc6, type: 2}
+    Kind: 10
+    NameKey: item.pickaxe.chain_cooldown
+    Max: 1
+    BaseCost: 5000
+    Clue: 9
+    Requires: 8
+    BaseValue: 10
+    PerLevel: -2
+    FormatKey: item.pickaxe.chain_cooldown.format
+  - Weapon: {fileID: 11400000, guid: a7a5aeb89ba44f0890f41d42af2debc6, type: 2}
+    Kind: 14
+    NameKey: item.pickaxe.chain_duration
+    Max: 2
+    BaseCost: 4000
+    Clue: 8
+    Requires: 8
+    BaseValue: 5
+    PerLevel: 1.5
+    FormatKey: item.pickaxe.chain_duration.format
+  - Weapon: {fileID: 11400000, guid: 079baf07d4a6d2006c9a8422d8de551d, type: 2}
+    Kind: 0
+    NameKey: item.sword.speed
+    Max: 5
+    BaseCost: 800
+    Clue: 8
+    Requires: -1
+    BaseValue: 0
+    PerLevel: 0.1
+    FormatKey: item.sword.speed.format
+  - Weapon: {fileID: 11400000, guid: 079baf07d4a6d2006c9a8422d8de551d, type: 2}
+    Kind: 1
+    NameKey: item.sword.blocks
+    Max: 3
+    BaseCost: 1500
+    Clue: 8
+    Requires: -1
+    BaseValue: 0
+    PerLevel: 1
+    FormatKey: item.sword.blocks.format
+  - Weapon: {fileID: 11400000, guid: 079baf07d4a6d2006c9a8422d8de551d, type: 2}
+    Kind: 15
+    NameKey: item.sword.wave_count
+    Max: 2
+    BaseCost: 5000
+    Clue: 8
+    Requires: -1
+    BaseValue: 1
+    PerLevel: 1
+    FormatKey: item.sword.wave_count.format
+  - Weapon: {fileID: 11400000, guid: 079baf07d4a6d2006c9a8422d8de551d, type: 2}
+    Kind: 16
+    NameKey: item.sword.wave_time
+    Max: 2
+    BaseCost: 4000
+    Clue: 8
+    Requires: -1
+    BaseValue: 6
+    PerLevel: 2
+    FormatKey: item.sword.wave_time.format
+  - Weapon: {fileID: 11400000, guid: 079baf07d4a6d2006c9a8422d8de551d, type: 2}
+    Kind: 2
+    NameKey: item.sword.layers
+    Max: 1
+    BaseCost: 6000
+    Clue: 9
+    Requires: -1
+    BaseValue: 0
+    PerLevel: 1
+    FormatKey: item.sword.layers.format

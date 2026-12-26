@@ -1,0 +1,387 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16a0feb63b0158b7bf50599edb937fcd, type: 3}
+  m_Name: StringTable
+  m_EditorClassIdentifier: 
+  Entries:
+  - Key: charge.normal
+    Text: "\uc77c\ubc18"
+  - Key: charge.strong
+    Text: "\uac15\ud0c0!"
+  - Key: charge.super
+    Text: "\ucd08\uac15\ud0c0!!"
+  - Key: clue.1
+    Text: "\ub0a1\uc740 \uc548\uc804 \uc218\uce59 \uba54\ubaa8: \ubb34\ub108\uc9c4 \uad6c\uac04\uc740 \uc11c\ub450\ub974\uc9c0 \ub9d0\uace0 \ud30c\ub0b4\ub77c."
+  - Key: clue.2
+    Text: "\uacf5\uc0ac \ub3c4\uad6c\ud568\uc774\ub2e4. \uc4f8 \ub9cc\ud55c \ub9dd\uce58\uac00 \ub4e4\uc5b4 \uc788\ub2e4."
+  - Key: clue.3
+    Text: "\ubcbd\uc5d0 \uc0c8\uaca8\uc9c4 \ud45c\uc2dc. \uc548\ucabd \ubc14\uc704\uc77c\uc218\ub85d \ub2e8\ub2e8\ud558\ub2e4. \ud798\uc774 \ubaa8\uc790\ub77c\uba74 \ud574\uba38\uc640 \uc5c5\uadf8\ub808\uc774\ub4dc\uac00 \ud544\uc694\ud558\ub2e4."
+  - Key: clue.4
+    Text: "\ucc22\uc5b4\uc9c4 \ub3c4\uba74 \uc870\uac01. \ubd81\ucabd\uc744 \ub3cc\uc544 \uc2dc\uacc4 \ubc29\ud5a5\uc73c\ub85c \uae38\uc774 \uc774\uc5b4\uc9c4\ub2e4\uace0 \uc801\ud600 \uc788\ub2e4."
+  - Key: clue.5
+    Text: "\ub204\uad70\uac00 \ub0a8\uae34 \uc77c\uc9c0. \ud1b5\ub85c\ub294 \ubaa8\ub450 \ubb34\ub108\uc838\uc11c \uc9c1\uc811 \ud30c\uace0 \uac00\uc57c \ud55c\ub2e4\uace0 \ud55c\ub2e4."
+  - Key: clue.6
+    Text: "\ubc84\ub824\uc9c4 \uc7a5\ube44 \ucc3d\uace0\ub2e4. \uace1\uad2d\uc774\uac00 \uac78\ub824 \uc788\ub2e4."
+  - Key: clue.7
+    Text: "\uac31\ub3c4 \ubc30\uce58\ub3c4 \uc77c\ubd80. \ub3d9\ucabd\uc73c\ub85c \uac08\uc218\ub85d \uc554\ubc18\uc774 \ub2e8\ub2e8\ud558\ub2e4. \ubcf4\ub77c\ube5b \uad11\ub9e5\uc740 \uac15\ub3c4 16\uc774 \ud544\uc694\ud558\ub2e4."
+  - Key: clue.8
+    Text: "\ub179\uc2a8 \uc5f4\uc1e0 \uafb8\ub7ec\ubbf8. \ube44\uc0c1\ubb38 \uc5f4\uc1e0\uc778 \uac83 \uac19\ub2e4."
+  - Key: clue.9
+    Text: "\ub9c8\uc9c0\ub9c9 \uc9c0\ub3c4 \uc870\uac01. \ucd9c\uad6c\ub294 \ub3d9\ucabd \ub05d \ub0a8\ucabd\uc5d0 \uc788\ub2e4."
+  - Key: clue.10
+    Text: "\ube44\uc0c1\ubb38 \uac1c\ud3d0 \uc7a5\uce58\ub97c \ucc3e\uc558\ub2e4. \ucd9c\uad6c\uac00 \uc5f4\ub838\ub2e4!"
+  - Key: effect.attack_depth
+    Text: "\ud0c0\uaca9 \uae4a\uc774"
+  - Key: effect.attack_power
+    Text: "\uc870\uac01 \ud280\ub294 \ud798"
+  - Key: effect.attack_radius
+    Text: "\ud0c0\uaca9 \ubc18\uc9c0\ub984"
+  - Key: effect.attack_speed
+    Text: "\ud0c0\uaca9 \uc18d\ub3c4"
+  - Key: effect.blow_rate
+    Text: "\ub0b4\ubfdc\ub294 \uc18d\ub3c4"
+  - Key: effect.tank_capacity
+    Text: "\ud0f1\ud06c \uc6a9\ub7c9"
+  - Key: effect.vacuum_capture
+    Text: "\ucd08\ub2f9 \ud761\uc785 \uc218"
+  - Key: effect.vacuum_range
+    Text: "\ud761\uc785 \uac70\ub9ac"
+  - Key: effect.vacuum_speed
+    Text: "\ube68\ub824\uc624\ub294 \uc18d\ub3c4"
+  - Key: hud.alt_key
+    Text: "\uc6b0\ud074\ub9ad"
+  - Key: hud.attack_desc
+    Text: "\ub54c\ub9ac\uae30"
+  - Key: hud.attack_key
+    Text: "\uc88c\ud074\ub9ad"
+  - Key: hud.blow_desc
+    Text: "\ub0b4\ubfdc\uae30"
+  - Key: hud.charge_attack_desc
+    Text: "\ub54c\ub9ac\uae30 (\uae38\uac8c=\ucda9\uc804)"
+  - Key: hud.cursor_desc
+    Text: "\uba54\ub274"
+  - Key: hud.cursor_key
+    Text: "Esc"
+  - Key: hud.full_message
+    Text: "\uac00\ub4dd \ucc38! \uc6b0\ud074\ub9ad\uc73c\ub85c \ubd84\uc1c4\uae30\uc5d0 \uc3df\uc73c\uc138\uc694"
+  - Key: hud.load_format
+    Text: "{0:N0} / {1:N0}"
+  - Key: hud.load_label
+    Text: "\uc801\uc7ac"
+  - Key: hud.menu_desc
+    Text: "\uc5c5\uadf8\ub808\uc774\ub4dc"
+  - Key: hud.menu_key
+    Text: "Tab"
+  - Key: hud.money_format
+    Text: "{0:N0}\uc6d0"
+  - Key: hud.money_label
+    Text: "\uc218\uc775"
+  - Key: hud.move_desc
+    Text: "\uc774\ub3d9"
+  - Key: hud.move_key
+    Text: "WASD"
+  - Key: hud.popup_format
+    Text: "+{0:N0}\uc6d0"
+  - Key: hud.run_desc
+    Text: "\ub2ec\ub9ac\uae30"
+  - Key: hud.run_key
+    Text: "Shift"
+  - Key: hud.sell_guide
+    Text: "\ub178\ub780 \uae30\ub465 \uc606 \ubd84\uc1c4\uae30\uc5d0 \uc870\uac01\uc744 \ub123\uc73c\uba74 \ud310\ub9e4"
+  - Key: hud.suck_desc
+    Text: "\ud761\uc785"
+  - Key: hud.vacuum_key
+    Text: "2"
+  - Key: hud.vacuum_name
+    Text: "\uccad\uc18c\uae30"
+  - Key: hud.weapon_key
+    Text: "1"
+  - Key: hud.weapon_key_format
+    Text: "\ubb34\uae30 {0}"
+  - Key: hud.weapon_label
+    Text: "\ubb34\uae30"
+  - Key: hud.wheel_desc
+    Text: "\ubb34\uae30 \uc120\ud0dd"
+  - Key: hud.wheel_key
+    Text: "\ud720"
+  - Key: item.fist.blocks
+    Text: "\ud0c0\uaca9 \uce78"
+  - Key: item.fist.blocks.format
+    Text: "{0}\uce78"
+  - Key: item.fist.layers
+    Text: "\ud0c0\uaca9 \uce35"
+  - Key: item.fist.layers.format
+    Text: "{0}\uce35"
+  - Key: item.fist.rage_need
+    Text: "\ubd84\ub178 \ud544\uc694 \ud69f\uc218"
+  - Key: item.fist.rage_need.format
+    Text: "{0}\ud68c"
+  - Key: item.fist.rage_time
+    Text: "\ubd84\ub178 \uc9c0\uc18d"
+  - Key: item.fist.rage_time.format
+    Text: "{0}\ucd08"
+  - Key: item.fist.rage_unlock
+    Text: "\ub09c\ud0c0 (\uc5f0\uc18d \uacf5\uaca9)"
+  - Key: item.fist.range
+    Text: "\uc0ac\uac70\ub9ac"
+  - Key: item.fist.range.format
+    Text: "+{0:0.0}m"
+  - Key: item.fist.speed
+    Text: "\uacf5\uaca9 \uc18d\ub3c4"
+  - Key: item.fist.speed.format
+    Text: "+{0:0%}"
+  - Key: item.hammer.blocks
+    Text: "\ud0c0\uaca9 \uce78"
+  - Key: item.hammer.blocks.format
+    Text: "{0}\uce78"
+  - Key: item.hammer.charge_move
+    Text: "\ucda9\uc804 \uc911 \uc774\ub3d9"
+  - Key: item.hammer.charge_move.format
+    Text: "{0:0%}"
+  - Key: item.hammer.charge_time
+    Text: "\ucda9\uc804 \uc2dc\uac04"
+  - Key: item.hammer.charge_time.format
+    Text: "{0:0.00}\ucd08"
+  - Key: item.hammer.layers
+    Text: "\ud0c0\uaca9 \uce35"
+  - Key: item.hammer.layers.format
+    Text: "{0}\uce35"
+  - Key: item.hammer.speed
+    Text: "\uacf5\uaca9 \uc18d\ub3c4"
+  - Key: item.hammer.speed.format
+    Text: "+{0:0%}"
+  - Key: item.hammer.strong_unlock
+    Text: "\uac15\ud0c0 (\uae38\uac8c \ub20c\ub7ec \ucda9\uc804)"
+  - Key: item.hammer.super_unlock
+    Text: "\ucd08\uac15\ud0c0"
+  - Key: item.pickaxe.blocks
+    Text: "\ud0c0\uaca9 \uce78"
+  - Key: item.pickaxe.blocks.format
+    Text: "{0}\uce78"
+  - Key: item.pickaxe.chain_cooldown
+    Text: "\uc5f0\uc1c4 \uc7ac\uc0ac\uc6a9"
+  - Key: item.pickaxe.chain_cooldown.format
+    Text: "{0}\ucd08"
+  - Key: item.pickaxe.chain_duration
+    Text: "\uc5f0\uc1c4 \uc9c0\uc18d"
+  - Key: item.pickaxe.chain_duration.format
+    Text: "{0}\ucd08"
+  - Key: item.pickaxe.chain_max
+    Text: "\uc5f0\uc1c4 \uce78 \uc218"
+  - Key: item.pickaxe.chain_max.format
+    Text: "+{0}\uce78"
+  - Key: item.pickaxe.chain_unlock
+    Text: "\uc5f0\uc1c4 \ucc44\uad74 (\uc6b0\ud074\ub9ad)"
+  - Key: item.pickaxe.range
+    Text: "\uc0ac\uac70\ub9ac"
+  - Key: item.pickaxe.range.format
+    Text: "+{0:0.0}m"
+  - Key: item.pickaxe.speed
+    Text: "\uacf5\uaca9 \uc18d\ub3c4"
+  - Key: item.pickaxe.speed.format
+    Text: "+{0:0%}"
+  - Key: item.sword.blocks
+    Text: "\ud0c0\uaca9 \uce78"
+  - Key: item.sword.blocks.format
+    Text: "{0}\uce78"
+  - Key: item.sword.layers
+    Text: "\ud0c0\uaca9 \uce35"
+  - Key: item.sword.layers.format
+    Text: "{0}\uce35"
+  - Key: item.sword.speed
+    Text: "\uacf5\uaca9 \uc18d\ub3c4"
+  - Key: item.sword.speed.format
+    Text: "+{0:0%}"
+  - Key: item.sword.wave_count
+    Text: "\uac80\uae30 \uac1c\uc218"
+  - Key: item.sword.wave_count.format
+    Text: "{0}\ubc1c"
+  - Key: item.sword.wave_time
+    Text: "\uac80\uae30 \uc2dc\uac04"
+  - Key: item.sword.wave_time.format
+    Text: "{0}\ucd08"
+  - Key: menu.buy_format
+    Text: "\uac15\ud654 {0:N0}\uc6d0"
+  - Key: menu.cap_button
+    Text: "\uc0c1\ud55c"
+  - Key: menu.close_desc
+    Text: "\ub2eb\uae30"
+  - Key: menu.close_key
+    Text: "Tab"
+  - Key: menu.free_button
+    Text: "\uac15\ud654 (\ub514\ubc84\uadf8 \ubb34\ub8cc)"
+  - Key: menu.level_format
+    Text: "Lv {0}/{1}"
+  - Key: menu.max_button
+    Text: "\ucd5c\ub300"
+  - Key: menu.money_format
+    Text: "\ubcf4\uc720 {0:N0}\uc6d0"
+  - Key: menu.strength_format
+    Text: "\uac15\ub3c4 {0:0.#}  (\uac15\ud654\ud560\uc218\ub85d \uc624\ub978\ub2e4)"
+  - Key: menu.title
+    Text: "\uc5c5\uadf8\ub808\uc774\ub4dc"
+  - Key: menu.vacuum_header
+    Text: "\uccad\uc18c\uae30"
+  - Key: message.acquired
+    Text: "{0} \ud68d\ub4dd!"
+  - Key: message.chain_active
+    Text: "\uc5f0\uc1c4 \ucc44\uad74 \ubc1c\ub3d9 \uc911 {0:0.0}\ucd08"
+  - Key: message.chain_cooldown
+    Text: "\uc6b0\ud074\ub9ad: \uc5f0\uc1c4 \ucc44\uad74 \ucfe8\ud0c0\uc784 {0:0.0}\ucd08"
+  - Key: message.chain_ready
+    Text: "\uc6b0\ud074\ub9ad: \uc5f0\uc1c4 \ucc44\uad74 ({0:0.#}\ucd08 \ub3d9\uc548 \uace1\uad2d\uc774\uc9c8\ub9c8\ub2e4 +{1}\uce78)"
+  - Key: message.charge_release
+    Text: "\ub5bc\uba74 \ub0b4\ub9ac\uce58\uae30  \uc6b0\ud074\ub9ad: \ucda9\uc804 \ucde8\uc18c"
+  - Key: message.charge_start
+    Text: "\uc88c\ud074\ub9ad \uae38\uac8c: \ucda9\uc804 (\uc624\ub798 \ub204\ub97c\uc218\ub85d \uac15\ud558\ub2e4)"
+  - Key: message.debug_drop_off
+    Text: "\ub514\ubc84\uadf8: \uc870\uac01 \ub4dc\ub78d \ub054"
+  - Key: message.debug_drop_on
+    Text: "\ub514\ubc84\uadf8: \uc870\uac01 \ub4dc\ub78d \ucf2c"
+  - Key: message.debug_unlock_all
+    Text: "\ub514\ubc84\uadf8: \uc804\uccb4 \uac15\ud654 + \ubb34\uae30 \uc804\ubd80 \ud68d\ub4dd"
+  - Key: message.rage_cancel
+    Text: "\uc6b0\ud074\ub9ad: \ubd84\ub178 \ucde8\uc18c (\ub0a8\uc740 {0:0.0}\ucd08)"
+  - Key: message.rage_fill
+    Text: "\uc5f0\uc18d \uacf5\uaca9\uc73c\ub85c \ubd84\ub178 \uac8c\uc774\uc9c0\ub97c \ucc44\uc6b0\uc138\uc694 ({0}/{1})"
+  - Key: message.selling
+    Text: "\ud310\ub9e4 \uc911!  {0:N0}\uc6d0"
+  - Key: message.too_hard
+    Text: "\ub108\ubb34 \ub2e8\ub2e8\ud558\ub2e4!  \ud544\uc694 \uac15\ub3c4 {0:0} (\uc9c0\uae08 {1:0.#})"
+  - Key: pipe.install_prompt
+    Text: "E: \ud30c\uc774\ud504 \uc124\uce58 ({0}\uc6d0)"
+  - Key: pipe.installed_hint
+    Text: "\ud30c\uc774\ud504 \uc124\uce58 \uc644\ub8cc. \uc774 \uc124\uce58\ub300 \uc704\ub85c \uc870\uac01\uc744 \ub0b4\ubfdc\uc73c\uba74 \ubc14\ub85c \ud314\ub9b0\ub2e4."
+  - Key: pipe.need_previous_hint
+    Text: "\uc55e \ubc29\uae4c\uc9c0 \ud30c\uc774\ud504\ub97c \uba3c\uc800 \uc124\uce58\ud574\uc57c \ud55c\ub2e4."
+  - Key: pipe.need_previous_prompt
+    Text: "\uc55e \ubc29\uae4c\uc9c0 \ud30c\uc774\ud504\ub97c \uba3c\uc800 \uc124\uce58\ud574\uc57c \ud55c\ub2e4"
+  - Key: pipe.not_enough_hint
+    Text: "\ub3c8\uc774 \ubaa8\uc790\ub780\ub2e4. \ud30c\uc774\ud504 \uc124\uce58\uc5d0 {0}\uc6d0\uc774 \ud544\uc694\ud558\ub2e4."
+  - Key: pipe.price_prompt
+    Text: "\ud30c\uc774\ud504 \uc124\uce58 {0}\uc6d0 (\ubcf4\uc720 {1}\uc6d0)"
+  - Key: skill_hud.chain_label
+    Text: "\uc5f0\uc1c4 \ucc44\uad74  {0:0.0}\ucd08"
+  - Key: story.clear_time
+    Text: "\uac78\ub9b0 \uc2dc\uac04 {0}\ubd84 {1:00}\ucd08"
+  - Key: story.clear_title
+    Text: "\ud0c8\ucd9c \uc131\uacf5!"
+  - Key: story.clue_found
+    Text: "\ub2e8\uc11c {0}/{1}   {2}"
+  - Key: story.exit_guide
+    Text: "\ucd9c\uad6c \uc704\uce58\uac00 \uc9c0\ub3c4\uc5d0 \ud45c\uc2dc\ub41c\ub2e4."
+  - Key: story.exit_locked
+    Text: "\uc544\uc9c1 \ub098\uac08 \uc218 \uc5c6\ub2e4. \ub2e8\uc11c\ub97c \ubaa8\ub450 \ubaa8\uc544\uc57c \ud55c\ub2e4 ({0}/{1})"
+  - Key: story.exit_map_label
+    Text: "\ucd9c\uad6c"
+  - Key: story.inspect_prompt
+    Text: "F  \ub2e8\uc11c \uc870\uc0ac"
+  - Key: story.intro
+    Text: "\ubb34\ub108\uc9c4 \ub3d9\uad74\uc774\ub2e4. 1\ubc88 \ub2e8\uc11c\ub97c \ucc3e\uc544 \ud0c8\ucd9c\uad6c\ub97c \ucc3e\uc790. \uc9c0\ub3c4\ub294 \uc624\ub978\ucabd \uc704\uc5d0 \uc788\ub2e4.\n2\ubc88 \ubc29\ubd80\ud130 \uc788\ub294 \uc124\uce58\ub300\uc5d0\uc11c E\ub85c \ud30c\uc774\ud504\ub97c \uc124\uce58\ud558\uba74 \uadf8 \uc790\ub9ac\uc5d0\uc11c\ub3c4 \uc870\uac01\uc744 \ud314 \uc218 \uc788\ub2e4."
+  - Key: story.next_clue_guide
+    Text: "\ub2e4\uc74c \ub2e8\uc11c \uc704\uce58\uac00 \uc9c0\ub3c4\uc5d0 \ud45c\uc2dc\ub41c\ub2e4."
+  - Key: story.progress_title
+    Text: "\ub2e8\uc11c {0}/{1}"
+  - Key: story.restart_key
+    Text: "R"
+  - Key: story.restart_label
+    Text: "\ucc98\uc74c\ubd80\ud130 \ub2e4\uc2dc"
+  - Key: story.restarted
+    Text: "\ucc98\uc74c\ubd80\ud130 \ub2e4\uc2dc \uc2dc\uc791\ud55c\ub2e4."
+  - Key: story.strength_label
+    Text: "\ud0c0\uaca9 \uac15\ub3c4 {0:0.#}"
+  - Key: story.upgrade_check
+    Text: "\uccad\uc18c\uae30 \uac15\ud654 \uc0c1\ud55c\uc744 \ud655\uc778\ud558\uc790."
+  - Key: story.upgrade_opened
+    Text: "\uc0c8 \uac15\ud654\ub97c \uc0b4 \uc218 \uc788\ub2e4: {0}."
+  - Key: sword_wave.active
+    Text: "\uac80\uae30 \ubc1c\ub3d9 \uc911  {0:0.0}\ucd08"
+  - Key: sword_wave.cooldown
+    Text: "\uac80\uae30 \uc7ac\uc0ac\uc6a9  {0:0.0}\ucd08"
+  - Key: sword_wave.gauge
+    Text: "\uac80\uae30 {0:0.0}\ucd08"
+  - Key: sword_wave.ready
+    Text: "\uc6b0\ud074\ub9ad: \uac80\uae30 ({0:0}\ucd08 \ub3d9\uc548 \ubca8 \ub54c\ub9c8\ub2e4 {1}\ubc1c, \ub05d\ub098\uba74 \ud070 \uac80\uae30)"
+  - Key: upgrade.locked_text
+    Text: "\uc7a0\uae40"
+  - Key: upgrade.unlocked_text
+    Text: "\uc0ac\uc6a9 \uac00\ub2a5"
+  - Key: vacuum.suction_range
+    Text: "\ud761\uc785 \uac70\ub9ac"
+  - Key: vacuum.suction_speed
+    Text: "\ud761\uc785 \uc18d\ub3c4"
+  - Key: vacuum.tank_capacity
+    Text: "\ud0f1\ud06c \uc6a9\ub7c9"
+  - Key: wall.dirt
+    Text: "\ud759"
+  - Key: wall.granite
+    Text: "\ud654\uac15\uc554"
+  - Key: wall.ore
+    Text: "\uad11\ub9e5"
+  - Key: wall.rock
+    Text: "\ubc14\uc704"
+  - Key: weapon.fist
+    Text: "\uc8fc\uba39"
+  - Key: weapon.hammer
+    Text: "\ub9dd\uce58"
+  - Key: weapon.pickaxe
+    Text: "\uace1\uad2d\uc774"
+  - Key: weapon.sword
+    Text: "\uac80"
+  - Key: screen.title
+    Text: "\ub3d9\uad74 \ud0c8\ucd9c"
+  - Key: screen.pause
+    Text: "\uc77c\uc2dc\uc815\uc9c0"
+  - Key: screen.settings
+    Text: "\uc124\uc815"
+  - Key: screen.continue
+    Text: "\uc774\uc5b4\ud558\uae30"
+  - Key: screen.start
+    Text: "\uc2dc\uc791"
+  - Key: screen.new_game
+    Text: "\uc0c8 \uac8c\uc784"
+  - Key: screen.new_game_confirm
+    Text: "\uc800\uc7a5\uc744 \uc9c0\uc6b0\uace0 \uc2dc\uc791\ud560\uae4c\uc694?"
+  - Key: screen.resume
+    Text: "\uacc4\uc18d\ud558\uae30"
+  - Key: screen.save
+    Text: "\uc800\uc7a5"
+  - Key: screen.to_title
+    Text: "\ucc98\uc74c \ud654\uba74"
+  - Key: screen.quit
+    Text: "\uac8c\uc784 \uc885\ub8cc"
+  - Key: screen.back
+    Text: "\ub4a4\ub85c"
+  - Key: screen.frame_limit_format
+    Text: "\ud504\ub808\uc784 \uc81c\ud55c: {0}"
+  - Key: screen.vsync_format
+    Text: "\uc218\uc9c1\ub3d9\uae30\ud654: {0}"
+  - Key: screen.limit_monitor
+    Text: "\ubaa8\ub2c8\ud130 \uc8fc\uc0ac\uc728"
+  - Key: screen.limit_none
+    Text: "\uc81c\ud55c \uc5c6\uc74c"
+  - Key: screen.on
+    Text: "\ucf2c"
+  - Key: screen.off
+    Text: "\ub054"
+  - Key: screen.saved
+    Text: "\uc800\uc7a5\ud588\uc2b5\ub2c8\ub2e4"
+  - Key: screen.resolution_format
+    Text: "\ud574\uc0c1\ub3c4: {0} \u00d7 {1}"
+  - Key: screen.window_format
+    Text: "\ud654\uba74 \ubaa8\ub4dc: {0}"
+  - Key: screen.fullscreen
+    Text: "\uc804\uccb4 \ud654\uba74"
+  - Key: screen.windowed
+    Text: "\ucc3d \ubaa8\ub4dc"
+  - Key: screen.borderless
+    Text: "\ud14c\ub450\ub9ac \uc5c6\ub294 \ucc3d \ubaa8\ub4dc"

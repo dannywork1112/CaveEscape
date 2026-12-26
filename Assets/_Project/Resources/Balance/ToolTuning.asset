@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bc6a2b5c3aba491e818fb842f6ed3aa, type: 3}
+  m_Name: ToolTuning
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.ToolTuning
+  AimStartDistance: 10
+  AimMinDistance: 1.5
+  AimMaxDistance: 30
+  AimFollowSpeed: 14
+  BlowMinDistance: 2
+  BlowMaxDistance: 60
+  BlowDefaultDistance: 20
+  InputResumeDelay: 0.3

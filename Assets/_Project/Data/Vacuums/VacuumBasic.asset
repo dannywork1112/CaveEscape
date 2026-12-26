@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b3069c5a78f477caa932139d60172c0, type: 3}
+  m_Name: VacuumBasic
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.VacuumProfile
+  ViewPrefab: {fileID: 6178904050744604204, guid: 5f9fec4d8f2ea9643ab5ce15ad790357, type: 3}
+  Suction:
+    Range: 7
+    Angle: 10
+    Speed: 18
+    Acceleration: 40
+    CaptureRate: 150
+  Tank:
+    Capacity: 500
+    HoldRadius: 0.9
+    PullWhenFull: 0
+  Shrink:
+    StartDistance: 3
+    EndScale: 0.8
+    Ease:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 1
+        outSlope: 1
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    ArriveDistance: 0.25
+  Blow:
+    Rate: 250
+    Speed: 7
+    Spread: 8
+  View:
+    NozzleLocal: {x: 0.2, y: -0.22, z: 0.8}
+    HeadSetback: 0.15
+    HeadTilt: {x: 0, y: 0, z: 0}
+    AimDistanceFixed: 5
+    AimAtTerrain: 0
+    OutlineBoxesInRange: 1

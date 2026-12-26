@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b57236c3e12f4d1b0f5f59ccccda8247, type: 3}
+  m_Name: VacuumFxRules
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.VacuumFxRules
+  SuckVolume: {x: 0.45, y: 0.15}
+  SuckFadeSpeed: 3
+  SuckPitch: {x: 0.85, y: 0.55}
+  FullPitchBonus: 0.15
+  PitchFollow: 6
+  StopBelow: 0.01
+  BlowVolume: 0.5
+  BlowFadeSpeed: 6
+  PopPerFrame: 3
+  PopVolume: 0.3
+  PopPitch: {x: 0.8, y: 1.5}
+  PopInterval: 0.035
+  PopPuff: {x: 0.5, y: 0.3}
+  PopPuffColor: {r: 0.7, g: 0.85, b: 1, a: 0.5}
+  PopPuffCount: 2
+  FullVolume: 0.55
+  FullInterval: 0.8
+  StreamRate: 140
+  StreamFullRate: 40
+  StreamMaxDistance: 9
+  StreamStart: 1.2
+  StreamMinFar: 1.5
+  StreamMaxAngle: 30
+  StreamSpread: {x: 0.2, y: 1}
+  StreamSpeed: {x: 8, y: 13}
+  StreamMinLife: 0.05
+  StreamSize: {x: 0.03, y: 0.07}
+  StreamColor: {r: 0.75, g: 0.92, b: 1, a: 0.55}
+  StreamFullColor: {r: 1, g: 0.55, b: 0.45, a: 0.5}
+  BlowRate: 70
+  BlowScatter: 0.25
+  BlowSpeed: {x: 5, y: 9}
+  BlowPuff: {x: 0.18, y: 0.45}
+  BlowColor: {r: 0.85, g: 0.82, b: 0.75, a: 0.35}

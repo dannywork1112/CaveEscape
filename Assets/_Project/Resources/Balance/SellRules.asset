@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8620ec9efe890fdb130aa9664dbf2977, type: 3}
+  m_Name: SellRules
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.SellRules
+  InletHalfX: 1
+  InletHalfZ: 1
+  InletTop: 1.5
+  FlightTime: 0.45
+  FlightTimeRange: {x: 0.9, y: 1.2}
+  PouringHold: 0.5
+  LandingSpread: 0.4
+  LandingDepth: 0.5
+  EndScaleRatio: 0.3
+  ArcHeight: 0.15
+  SpinSpeed: 9
+  ShrinkSpeed: 1.5
+  PieceValue: 5

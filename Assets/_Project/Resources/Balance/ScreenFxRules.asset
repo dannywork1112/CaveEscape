@@ -1,0 +1,173 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7dc8987dfdc3dcd494312107920fa75, type: 3}
+  m_Name: ScreenFxRules
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.ScreenFxRules
+  SmashStart:
+    Trauma: 0.15
+    TraumaCap: 0.4
+    Kick: 0
+    Flash: {r: 1, g: 0.9, b: 0.5, a: 1}
+    FlashAlpha: 0.18
+    Fov: 0
+    Lens: 0
+    Chroma: 0
+    Rumble: 0
+  SkillStart:
+    Trauma: 0.2
+    TraumaCap: 0.3
+    Kick: 0
+    Flash: {r: 0.9, g: 0.95, b: 1, a: 1}
+    FlashAlpha: 0.2
+    Fov: 0
+    Lens: 0.3
+    Chroma: 0.4
+    Rumble: 0
+  SmashMiss:
+    Trauma: 0.25
+    TraumaCap: 0.5
+    Kick: 0
+    Flash: {r: 0.8, g: 0.85, b: 1, a: 1}
+    FlashAlpha: 0.12
+    Fov: 0
+    Lens: 0
+    Chroma: 0
+    Rumble: 0
+  BigBurst:
+    Trauma: 0.85
+    TraumaCap: 1
+    Kick: 2.2
+    Flash: {r: 1, g: 0.95, b: 0.75, a: 1}
+    FlashAlpha: 0.8
+    Fov: 8
+    Lens: 0.6
+    Chroma: 0.85
+    Rumble: 1.5
+  RageStart:
+    Trauma: 0.45
+    TraumaCap: 0.6
+    Kick: 1.2
+    Flash: {r: 1, g: 0.25, b: 0.18, a: 1}
+    FlashAlpha: 0.45
+    Fov: 5
+    Lens: 0.4
+    Chroma: 0.6
+    Rumble: 0.8
+  RageCancel:
+    Trauma: 0
+    TraumaCap: 0
+    Kick: 0
+    Flash: {r: 0.8, g: 0.85, b: 1, a: 1}
+    FlashAlpha: 0.08
+    Fov: 0
+    Lens: 0
+    Chroma: 0
+    Rumble: 0
+  RageEnd:
+    Trauma: 0
+    TraumaCap: 0
+    Kick: 0
+    Flash: {r: 1, g: 0.7, b: 0.5, a: 1}
+    FlashAlpha: 0.15
+    Fov: 0
+    Lens: 0
+    Chroma: 0
+    Rumble: 0
+  ChargeStrong:
+    Trauma: 0.2
+    TraumaCap: 0.35
+    Kick: 0.5
+    Flash: {r: 1, g: 0.7, b: 0.3, a: 1}
+    FlashAlpha: 0.22
+    Fov: 0
+    Lens: 0
+    Chroma: 0
+    Rumble: 0
+  ChargeSuper:
+    Trauma: 0.4
+    TraumaCap: 0.6
+    Kick: 1
+    Flash: {r: 1, g: 0.25, b: 0.15, a: 1}
+    FlashAlpha: 0.4
+    Fov: 0
+    Lens: 0.3
+    Chroma: 0
+    Rumble: 0
+  ReleaseStrong:
+    Trauma: 0.5
+    TraumaCap: 0.8
+    Kick: 1.4
+    Flash: {r: 1, g: 0.85, b: 0.55, a: 1}
+    FlashAlpha: 0.4
+    Fov: 4
+    Lens: 0.35
+    Chroma: 0.5
+    Rumble: 0
+  BlockedLightColor: {r: 1, g: 0.92, b: 0.75, a: 1}
+  HitLightOffset: 0.4
+  HitLightRange: {x: 5, y: 7, z: 4}
+  HitLightPeak: {x: 2.5, y: 8, z: 10}
+  BlockedPeakBonus: 3
+  HitLightDecay: 6
+  HitLightOffBelow: 0.02
+  TraumaDecay: 1.4
+  TraumaPower: 1.5
+  ShakeFrequency: 26
+  ShakeDistance: 0.17
+  ShakeAngles: {x: 3.2, y: 2.2, z: 5}
+  KickPitch: 26
+  KickRoll: 15
+  KickSpring: 140
+  KickDamping: 13
+  KickLimit: 6
+  KickSpeedLimit: 80
+  RumbleTrauma: 0.3
+  FovDecay: 8
+  LensDecay: 7
+  ChromaDecay: 5
+  ChargeLens: 0.2
+  LensLimit: 0.5
+  ChromaLimit: 0.6
+  FovOffsetRange: {x: -8, y: 25}
+  FovRange: {x: 20, y: 110}
+  FlashDecay: 7
+  RingTime: 0.6
+  RingScale: {x: 0.12, y: 1.9}
+  RingAlpha: 0.9
+  RingFade: 1.4
+  SpeedLineInterval: 0.045
+  SpeedLineAngle: 47
+  SpeedLineScale: 1.15
+  SpeedLineLayerScale: 0.22
+  SpeedLineWobble: 0.08
+  SpeedLineWobbleSpeed: 30
+  SpeedLineAlpha: {x: 0.32, y: 0.2}
+  PulseBase: 0.75
+  PulseSwing: 0.25
+  RingEasePower: 3
+  VolumePriority: 50
+  ChargeMood:
+    Fov: 6
+    Chroma: 0.22
+    Speed: 4
+  FlurryMood:
+    Fov: 14
+    Chroma: 0.1
+    Speed: 5
+  StrongTint:
+    PulseSpeed: 9
+    Color: {r: 1, g: 0.8, b: 0.22, a: 1}
+    Alpha: 0.5
+  SuperTint:
+    PulseSpeed: 24
+    Color: {r: 1, g: 0.95, b: 0.5, a: 1}
+    Alpha: 0.95

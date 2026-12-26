@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76151fa4cdb6bf2637490c247e4fd8a7, type: 3}
+  m_Name: MenuRules
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.MenuRules
+  RowHeight: 82
+  ColumnWidth: 530
+  ColumnGap: 16
+  Padding: 20
+  HeaderHeight: 156
+  FooterHeight: 52
+  Backdrop: {r: 0.03, g: 0.02, b: 0.06, a: 0.6}
+  RowEdge: {r: 0.3, g: 0.27, b: 0.45, a: 1}
+  WheelCursorRadius: 90
+  WheelDeadZone: 25
+  WheelSensitivity: 0.6
+  WheelTileRadius: 150
+  WheelTileSize: {x: 120, y: 44}
+  EffectNames:
+  - Target: 0
+    LabelKey: effect.attack_radius
+  - Target: 1
+    LabelKey: effect.attack_depth
+  - Target: 2
+    LabelKey: effect.attack_power
+  - Target: 3
+    LabelKey: effect.attack_speed
+  - Target: 4
+    LabelKey: effect.vacuum_range
+  - Target: 5
+    LabelKey: effect.vacuum_speed
+  - Target: 6
+    LabelKey: effect.vacuum_capture
+  - Target: 7
+    LabelKey: effect.tank_capacity
+  - Target: 8
+    LabelKey: effect.blow_rate

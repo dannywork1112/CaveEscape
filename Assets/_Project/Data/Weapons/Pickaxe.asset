@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 777d8f2f11104b71851746bce17a8535, type: 3}
+  m_Name: Pickaxe
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.WeaponProfile
+  NameKey: weapon.pickaxe
+  Basic: {fileID: 11400000, guid: 927dc2211665409589bc4399b08c4c72, type: 2}
+  Specials:
+  - {fileID: 11400000, guid: 7efb8e7c627440819f6b52a8524aacde, type: 2}
+  UnlockClue: 6
+  Motion: 1
+  SwingSound:
+    Heavy: 0
+    Volume: 0.45
+    Pitch: {x: 0.8, y: 0.95}
+  ViewPrefab: {fileID: 2469734754883698928, guid: 0f08ac1f1569476419f6c604e810b563, type: 3}
+  Model:
+    Prefab: {fileID: 2999748106215116, guid: a9de5a98f016a334c9a1113e07b1a12f, type: 3}
+    Material: {fileID: 2100000, guid: 63ed12ac459e5aa09745e15c9ef821cf, type: 2}
+    Position: {x: 0, y: 0, z: 0}
+    Rotation: {x: 0, y: 90, z: 0}
+    Scale: 1
+    Glows: 1
+    GlowCenter: {x: 0, y: 0.4, z: 0}
+  HeldModel:
+  - Name: "\uC190"
+    Position: {x: 0, y: -0.02, z: 0}
+    Scale: {x: 0.09, y: 0.09, z: 0.09}
+    Color: {r: 0.93, g: 0.74, b: 0.6, a: 1}
+    Glows: 0

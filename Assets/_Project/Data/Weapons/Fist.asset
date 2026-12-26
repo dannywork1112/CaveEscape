@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 777d8f2f11104b71851746bce17a8535, type: 3}
+  m_Name: Fist
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.WeaponProfile
+  NameKey: weapon.fist
+  Basic: {fileID: 11400000, guid: ece877478483428ab26229428eb39baa, type: 2}
+  Specials:
+  - {fileID: 11400000, guid: 9f6de84135ee478a849a6c006c5c2413, type: 2}
+  UnlockClue: 0
+  Motion: 0
+  SwingSound:
+    Heavy: 0
+    Volume: 0.18
+    Pitch: {x: 0.9, y: 1.2}
+  ViewPrefab: {fileID: 6804664627766454628, guid: fa1200265090a384e8b0dffcd288b0ce, type: 3}
+  Model:
+    Prefab: {fileID: 0}
+    Material: {fileID: 0}
+    Position: {x: 0, y: 0, z: 0}
+    Rotation: {x: 0, y: 0, z: 0}
+    Scale: 1
+    Glows: 0
+    GlowCenter: {x: 0, y: 0, z: 0}
+  HeldModel: []

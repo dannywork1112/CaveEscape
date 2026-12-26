@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3095d18d3b8fba8fa4998582b4ca9a8d, type: 3}
+  m_Name: PlayerTuning
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.PlayerTuning
+  HalfWidth: 0.35
+  Height: 1.8
+  EyeHeight: 1.6
+  MaxFallSpeed: 40
+  PitchLimit: 89
+  NearClip: 0.05
+  BodyRadius: 0.5
+  BodyHeight: 2.1
+  Move:
+    WalkSpeed: 6
+    RunSpeed: 11
+    Gravity: 22
+    CollideDebris: 1
+    Sensitivity: 0.1

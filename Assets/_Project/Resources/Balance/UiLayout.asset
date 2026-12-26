@@ -1,0 +1,285 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98de206365bc8c9a86004c69b0ff72ee, type: 3}
+  m_Name: UiLayout
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.UiLayout
+  Widgets:
+    Notch: 2
+    BoxBorder: 2
+    PanelShadowOffset: 4
+    TextShadowOffset: 2
+    TextShadowAlpha: 0.9
+    ToastPadding: {x: 44, y: 22}
+    ToastFontSize: 22
+    BarBorder: 2
+    BarShine: 2
+    BarCellGap: 2
+    PipGap: 3
+    PipBorder: 1
+    ButtonFontSize: 20
+    ButtonPressLift: 1
+    KeyFontSize: 16
+    KeyCapFontShrink: 2
+    KeyRowHeight: 32
+    KeyGap: 14
+    KeyCapHeight: 26
+    KeyCapMinWidth: 30
+    KeyCapPadding: 16
+    KeyDescGap: 6
+    KeyDescExtra: 4
+    NoticeOffsetY: 160
+  Crosshair:
+    Parts:
+    - serializedVersion: 2
+      x: -2
+      y: -2
+      width: 4
+      height: 4
+    - serializedVersion: 2
+      x: -12
+      y: -1
+      width: 7
+      height: 2
+    - serializedVersion: 2
+      x: 5
+      y: -1
+      width: 7
+      height: 2
+    - serializedVersion: 2
+      x: -1
+      y: -12
+      width: 2
+      height: 7
+    - serializedVersion: 2
+      x: -1
+      y: 5
+      width: 2
+      height: 7
+    Outline: 1
+  Status:
+    MoneyLabel:
+      Area:
+        serializedVersion: 2
+        x: 18
+        y: 14
+        width: 100
+        height: 28
+      Size: 18
+    MoneyValue:
+      Area:
+        serializedVersion: 2
+        x: 100
+        y: 10
+        width: -20
+        height: 36
+      Size: 28
+    LoadLabel:
+      Area:
+        serializedVersion: 2
+        x: 18
+        y: 52
+        width: 60
+        height: 24
+      Size: 18
+    LoadBar:
+      serializedVersion: 2
+      x: 78
+      y: 54
+      width: -20
+      height: 22
+    LoadValue:
+      Area:
+        serializedVersion: 2
+        x: 78
+        y: 78
+        width: -20
+        height: 22
+      Size: 15
+    WeaponLabel:
+      Area:
+        serializedVersion: 2
+        x: 18
+        y: 102
+        width: 60
+        height: 22
+      Size: 18
+    WeaponValue:
+      Area:
+        serializedVersion: 2
+        x: 78
+        y: 102
+        width: -20
+        height: 22
+      Size: 18
+  KeyPanel:
+    Padding: 18
+    TopPadding: 12
+    BaseHeight: 34
+    SpecialRow: 28
+    SpecialHeight: 24
+    SpecialSize: 17
+    GuideBottom: 28
+    GuideHeight: 22
+    GuideSize: 14
+  Progress:
+    Title:
+      Area:
+        serializedVersion: 2
+        x: 18
+        y: 8
+        width: 200
+        height: 30
+      Size: 22
+    Strength:
+      Area:
+        serializedVersion: 2
+        x: -218
+        y: 10
+        width: -18
+        height: 28
+      Size: 18
+    Pips:
+      serializedVersion: 2
+      x: 18
+      y: 46
+      width: -18
+      height: 14
+    HintPadding: {x: 28, y: 8}
+  Clear:
+    Title:
+      Area:
+        serializedVersion: 2
+        x: 0
+        y: 30
+        width: 0
+        height: 80
+      Size: 0
+    Time:
+      Area:
+        serializedVersion: 2
+        x: 0
+        y: 130
+        width: 0
+        height: 40
+      Size: 24
+    KeysTop: 214
+    KeysHeight: 40
+    KeysPadding: 70
+    KeysExtra: 40
+  Menu:
+    Title:
+      Area:
+        serializedVersion: 2
+        x: 4
+        y: 14
+        width: 500
+        height: 40
+      Size: 30
+    Money:
+      Area:
+        serializedVersion: 2
+        x: -364
+        y: 18
+        width: -4
+        height: 36
+      Size: 24
+    Divider:
+      serializedVersion: 2
+      x: 0
+      y: 62
+      width: 0
+      height: 2
+    TabTop: 72
+    TabSize: {x: 160, y: 40}
+    TabGap: 8
+    TabFontSize: 20
+    Header:
+      Area:
+        serializedVersion: 2
+        x: 4
+        y: 122
+        width: 0
+        height: 24
+      Size: 17
+    RowSpacing: 8
+    CloseSize: {x: 300, y: 30}
+    CloseInset: {x: 4, y: 44}
+    RowName:
+      Area:
+        serializedVersion: 2
+        x: 16
+        y: 8
+        width: 240
+        height: 28
+      Size: 21
+    RowLevel:
+      Area:
+        serializedVersion: 2
+        x: 250
+        y: 11
+        width: 90
+        height: 24
+      Size: 17
+    RowPips:
+      serializedVersion: 2
+      x: 16
+      y: 38
+      width: 300
+      height: 10
+    PipStep: 24
+    RowValue:
+      Area:
+        serializedVersion: 2
+        x: 16
+        y: 52
+        width: -16
+        height: 24
+      Size: 16
+    RowButton:
+      Area:
+        serializedVersion: 2
+        x: -180
+        y: 8
+        width: -14
+        height: 40
+      Size: 17
+  Wheel:
+    TileFontSize: 18
+    CenterDot: 6
+    CursorSize: 14
+    CursorOutline: 2
+  Capacity:
+    Track: {fileID: 2800000, guid: 33dc3889418445ca8a9ec74ee03d3208, type: 3}
+    Fill: {fileID: 2800000, guid: 3278561ca86741caaa900d43e153c88c, type: 3}
+    Frames: 100
+    Columns: 10
+    DotSize: 5
+    DotOutline: 1
+  MapLabel:
+    ClueSize: {x: 40, y: 20}
+    ExitSize: {x: 80, y: 20}
+    FontSize: 14
+    Color: {r: 0, g: 0, b: 0, a: 1}
+    PulseBase: 0.6
+    PulseRange: 0.4
+  Popup:
+    Area:
+      serializedVersion: 2
+      x: -150
+      y: -60
+      width: 300
+      height: 60
+    WorldLift: 0.5
+    GrowSpeed: 8
+    RiseSteps: 14
+    RiseStep: 5
+    FadeFrom: 0.6

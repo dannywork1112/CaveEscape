@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bf31b6b16210053cec1a0428ecbd0c0, type: 3}
+  m_Name: SkillFxRules
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.SkillFxRules
+  ChainStartSound:
+    Volume: 1
+    Pitch: 1.2
+  ChainEndSound:
+    Volume: 0.6
+    Pitch: 0.7
+  BurstSound:
+    Volume: 1
+    Pitch: 1
+  BoomSound:
+    Volume: 1
+    Pitch: 0.75
+  BurstRumbleSound:
+    Volume: 0.9
+    Pitch: 1
+  ComboSound:
+    Volume: 0.35
+    Pitch: 1.1
+  ComboSoundStep:
+    Volume: 0.1
+    Pitch: 0.25
+  RagePowerSound:
+    Volume: 1
+    Pitch: 0.8
+  RageRumbleSound:
+    Volume: 0.6
+    Pitch: 1.2
+  RageCancelSound:
+    Volume: 0.35
+    Pitch: 0.7
+  RageEndSound:
+    Volume: 0.6
+    Pitch: 0.7
+  ChargeStrongSound:
+    Volume: 0.7
+    Pitch: 1.3
+  ChargeRumbleSound:
+    Volume: 0.9
+    Pitch: 0.9
+  ChargeRiserSound:
+    Volume: 0.8
+    Pitch: 1.5
+  ChargeReleaseSound:
+    Volume: 0.8
+    Pitch: 1
+  RingDistance: 5
+  BurstRingColor: {r: 1, g: 0.92, b: 0.6, a: 1}
+  BurstRingDistance: 4
+  ComboFlashColor: {r: 1, g: 0.55, b: 0.3, a: 1}
+  ComboFlash: {x: 0.06, y: 0.04}
+  ComboTrauma: 0.06
+  ComboTraumaCap: 0.2
+  RageRingColor: {r: 1, g: 0.4, b: 0.3, a: 1}
+  ChargeShakeFrom: 0.55
+  ChargeShake: {x: 0.04, y: 0.2}

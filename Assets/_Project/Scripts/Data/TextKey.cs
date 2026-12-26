@@ -1,0 +1,112 @@
+
+namespace CaveEscape
+{
+    /// <summary>코드에서 직접 쓰는 문구의 키. 데이터 항목의 키는 각 에셋에 있다.</summary>
+    public static class TextKey
+    {
+        public const string StoryClueFound = "story.clue_found";
+        public const string StoryUpgradeOpened = "story.upgrade_opened";
+        public const string StoryUpgradeCheck = "story.upgrade_check";
+        public const string StoryNextClueGuide = "story.next_clue_guide";
+        public const string StoryExitGuide = "story.exit_guide";
+        public const string StoryIntro = "story.intro";
+        public const string StoryRestarted = "story.restarted";
+        public const string StoryInspectPrompt = "story.inspect_prompt";
+        public const string StoryExitLocked = "story.exit_locked";
+        public const string StoryProgressTitle = "story.progress_title";
+        public const string StoryStrengthLabel = "story.strength_label";
+        public const string StoryExitMapLabel = "story.exit_map_label";
+        public const string StoryClearTitle = "story.clear_title";
+        public const string StoryClearTime = "story.clear_time";
+        public const string StoryRestartKey = "story.restart_key";
+        public const string StoryRestartLabel = "story.restart_label";
+        public const string MessageChargeStart = "message.charge_start";
+        public const string MessageChargeRelease = "message.charge_release";
+        public const string MessageRageFill = "message.rage_fill";
+        public const string MessageRageCancel = "message.rage_cancel";
+        public const string MessageChainReady = "message.chain_ready";
+        public const string MessageChainActive = "message.chain_active";
+        public const string MessageChainCooldown = "message.chain_cooldown";
+        public const string MessageTooHard = "message.too_hard";
+        public const string MessageAcquired = "message.acquired";
+        public const string MessageSelling = "message.selling";
+        public const string MessageDebugDropOn = "message.debug_drop_on";
+        public const string MessageDebugDropOff = "message.debug_drop_off";
+        public const string MessageDebugUnlockAll = "message.debug_unlock_all";
+        public const string MenuTitle = "menu.title";
+        public const string MenuMoneyFormat = "menu.money_format";
+        public const string MenuStrengthFormat = "menu.strength_format";
+        public const string MenuVacuumHeader = "menu.vacuum_header";
+        public const string MenuCloseKey = "menu.close_key";
+        public const string MenuCloseDesc = "menu.close_desc";
+        public const string MenuLevelFormat = "menu.level_format";
+        public const string MenuFreeButton = "menu.free_button";
+        public const string MenuBuyFormat = "menu.buy_format";
+        public const string MenuMaxButton = "menu.max_button";
+        public const string MenuCapButton = "menu.cap_button";
+        public const string UpgradeUnlockedText = "upgrade.unlocked_text";
+        public const string UpgradeLockedText = "upgrade.locked_text";
+        public const string PipeNeedPreviousHint = "pipe.need_previous_hint";
+        public const string PipeNotEnoughHint = "pipe.not_enough_hint";
+        public const string PipeInstalledHint = "pipe.installed_hint";
+        public const string PipeNeedPreviousPrompt = "pipe.need_previous_prompt";
+        public const string PipeInstallPrompt = "pipe.install_prompt";
+        public const string PipePricePrompt = "pipe.price_prompt";
+        public const string SkillHudChainLabel = "skill_hud.chain_label";
+        public const string HudMoneyLabel = "hud.money_label";
+        public const string HudMoneyFormat = "hud.money_format";
+        public const string HudLoadLabel = "hud.load_label";
+        public const string HudLoadFormat = "hud.load_format";
+        public const string HudWeaponLabel = "hud.weapon_label";
+        public const string HudVacuumName = "hud.vacuum_name";
+        public const string HudWeaponKey = "hud.weapon_key";
+        public const string HudVacuumKey = "hud.vacuum_key";
+        public const string HudWheelKey = "hud.wheel_key";
+        public const string HudMenuKey = "hud.menu_key";
+        public const string HudAttackKey = "hud.attack_key";
+        public const string HudAltKey = "hud.alt_key";
+        public const string HudMoveKey = "hud.move_key";
+        public const string HudRunKey = "hud.run_key";
+        public const string HudCursorKey = "hud.cursor_key";
+        public const string HudWeaponKeyFormat = "hud.weapon_key_format";
+        public const string HudWheelDesc = "hud.wheel_desc";
+        public const string HudMenuDesc = "hud.menu_desc";
+        public const string HudSuckDesc = "hud.suck_desc";
+        public const string HudAttackDesc = "hud.attack_desc";
+        public const string HudChargeAttackDesc = "hud.charge_attack_desc";
+        public const string HudBlowDesc = "hud.blow_desc";
+        public const string HudMoveDesc = "hud.move_desc";
+        public const string HudRunDesc = "hud.run_desc";
+        public const string HudCursorDesc = "hud.cursor_desc";
+        public const string HudSellGuide = "hud.sell_guide";
+        public const string HudFullMessage = "hud.full_message";
+        public const string HudPopupFormat = "hud.popup_format";
+        public const string ScreenTitle = "screen.title";
+        public const string ScreenPause = "screen.pause";
+        public const string ScreenSettings = "screen.settings";
+        public const string ScreenContinue = "screen.continue";
+        public const string ScreenStart = "screen.start";
+        public const string ScreenNewGame = "screen.new_game";
+        public const string ScreenNewGameConfirm = "screen.new_game_confirm";
+        public const string ScreenResume = "screen.resume";
+        public const string ScreenSave = "screen.save";
+        public const string ScreenToTitle = "screen.to_title";
+        public const string ScreenQuit = "screen.quit";
+        public const string ScreenBack = "screen.back";
+        public const string ScreenFrameLimitFormat = "screen.frame_limit_format";
+        public const string ScreenVSyncFormat = "screen.vsync_format";
+        public const string ScreenLimitMonitor = "screen.limit_monitor";
+        public const string ScreenLimitNone = "screen.limit_none";
+        public const string ScreenOn = "screen.on";
+        public const string ScreenOff = "screen.off";
+        public const string ScreenSaved = "screen.saved";
+        public const string ScreenResolutionFormat = "screen.resolution_format";
+        public const string ScreenWindowFormat = "screen.window_format";
+        public const string ScreenFullscreen = "screen.fullscreen";
+        public const string ScreenWindowed = "screen.windowed";
+        public const string ScreenBorderless = "screen.borderless";
+
+        /// <summary>n번째 단서 내용의 키.</summary>
+        public static string Clue(int number) => "clue." + number;
+    }
+}

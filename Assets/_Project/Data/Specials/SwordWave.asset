@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 571d1fe7071f66ffff6039cc4d08949c, type: 3}
+  m_Name: SwordWave
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.SwordWaveProfile
+  Duration: 6
+  Cooldown: 12
+  Count: 1
+  SpreadAngle: 16
+  StartDistance: 0.9
+  Tilts:
+  - 45
+  - -45
+  - 0
+  - 90
+  FinisherPatterns:
+  - Angles:
+    - 45
+    - -45
+  - Angles:
+    - 0
+    - 90
+  - Angles:
+    - 90
+    - 30
+    - -30
+  Look:
+    Intensity: 1.5
+    CoreWhite: 0.75
+    ChordRatio: 0.3
+    Pitch: 0
+    TrailLength: 0.9
+    Ragged: 0.6
+    GhostCount: 1
+    GhostGap: 0.4
+    GhostFade: 0.3
+    PopScale: 0.45
+    PopPortion: 0.15
+    FadePortion: 0.35
+  Wave:
+    Width: 1.6
+    Thickness: 0.26
+    Curve: 0.6
+    Speed: 9
+    Range: 5
+    Power: 1
+    MaxCells: 60
+    Pierce: 0
+    Color: {r: 0.15, g: 0.6, b: 1, a: 0.95}
+  Finisher:
+    Width: 4.5
+    Thickness: 0.6
+    Curve: 1.7
+    Speed: 18
+    Range: 10
+    Power: 3
+    MaxCells: 20000
+    Pierce: 1
+    Color: {r: 1, g: 0.62, b: 0.12, a: 0.95}
+  ReadyKey: sword_wave.ready
+  ActiveKey: sword_wave.active
+  CooldownKey: sword_wave.cooldown
+  GaugeKey: sword_wave.gauge

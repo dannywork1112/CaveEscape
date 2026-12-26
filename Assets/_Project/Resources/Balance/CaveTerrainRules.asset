@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9381a408962d65f078196da3e6bd52af, type: 3}
+  m_Name: CaveTerrainRules
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.CaveTerrainRules
+  DesignCell: 0.5
+  Cell: 0.2
+  DesignDim: {x: 240, y: 20, z: 180}
+  FillVersion: 1
+  DefaultRooms:
+  - x: 117
+    z: 93
+    radius: 9
+    height: 9
+  - x: 117
+    z: 75
+    radius: 5
+    height: 8
+  - x: 92
+    z: 60
+    radius: 6
+    height: 8
+  - x: 68
+    z: 92
+    radius: 6
+    height: 8
+  - x: 74
+    z: 138
+    radius: 7
+    height: 9
+  - x: 120
+    z: 168
+    radius: 7
+    height: 8
+  - x: 172
+    z: 150
+    radius: 7
+    height: 8
+  - x: 210
+    z: 110
+    radius: 7
+    height: 8
+  - x: 222
+    z: 150
+    radius: 7
+    height: 9
+  - x: 228
+    z: 92
+    radius: 7
+    height: 8
+  - x: 224
+    z: 36
+    radius: 8
+    height: 9
+  - x: 235
+    z: 36
+    radius: 3.5
+    height: 7
+  RoomEdgeNoise: 0.12
+  RoomEdgeFrequency: 0.09
+  RoomNoiseSeed: 13.7
+  DomeDrop: 3
+  MinRoomHeight: 4
+  CeilingReserve: 4
+  SpawnOffsetZ: -2
+  CrusherOffsetZ: 3
+  TierNoiseFrequency: 0.035
+  TierNoiseSeed: 11.7
+  TierNoiseAmplitude: 10
+  Tiers:
+  - NameKey: wall.dirt
+    RequiredStrength: 0
+    StartDistance: 0
+    Color: {r: 0.48, g: 0.36, b: 0.24, a: 1}
+    MapColor: {r: 0.2823529411764706, g: 0.21176470588235294, b: 0.1411764705882353, a: 1}
+    DamageRate: 1.25
+    GlowColor: {r: 1, g: 0.62, b: 0.25, a: 1}
+    Sparks: 0
+    HitLightColor: {r: 1, g: 0.72, b: 0.42, a: 1}
+    HitSound:
+      Seconds: 0.32
+      StartFrequency: 150
+      EndFrequency: 55
+      SineDecay: 14
+      NoiseCutoff: 700
+      NoiseDecay: 16
+      Crack: 0.2
+      Partials: []
+      PartialDecay: 0
+  - NameKey: wall.rock
+    RequiredStrength: 4
+    StartDistance: 40
+    Color: {r: 0.46, g: 0.46, b: 0.47, a: 1}
+    MapColor: {r: 0.3058823529411765, g: 0.3058823529411765, b: 0.3137254901960784, a: 1}
+    DamageRate: 0.7
+    GlowColor: {r: 0.3, g: 0.9, b: 0.82, a: 1}
+    Sparks: 3
+    HitLightColor: {r: 1, g: 0.86, b: 0.62, a: 1}
+    HitSound:
+      Seconds: 0.34
+      StartFrequency: 170
+      EndFrequency: 70
+      SineDecay: 13
+      NoiseCutoff: 2200
+      NoiseDecay: 20
+      Crack: 0.45
+      Partials: []
+      PartialDecay: 0
+  - NameKey: wall.granite
+    RequiredStrength: 10
+    StartDistance: 75
+    Color: {r: 0.26, g: 0.31, b: 0.42, a: 1}
+    MapColor: {r: 0.17254901960784313, g: 0.21176470588235294, b: 0.32941176470588235, a: 1}
+    DamageRate: 0.35
+    GlowColor: {r: 0.38, g: 0.58, b: 1, a: 1}
+    Sparks: 8
+    HitLightColor: {r: 0.7, g: 0.86, b: 1, a: 1}
+    HitSound:
+      Seconds: 0.4
+      StartFrequency: 240
+      EndFrequency: 90
+      SineDecay: 12
+      NoiseCutoff: 4000
+      NoiseDecay: 22
+      Crack: 0.6
+      Partials:
+      - 520
+      - 780
+      PartialDecay: 16
+  - NameKey: wall.ore
+    RequiredStrength: 16
+    StartDistance: 110
+    Color: {r: 0.34, g: 0.2, b: 0.46, a: 1}
+    MapColor: {r: 0.3058823529411765, g: 0.1568627450980392, b: 0.4235294117647059, a: 1}
+    DamageRate: 0.18
+    GlowColor: {r: 0.86, g: 0.36, b: 1, a: 1}
+    Sparks: 14
+    HitLightColor: {r: 1, g: 0.9, b: 0.4, a: 1}
+    HitSound:
+      Seconds: 0.7
+      StartFrequency: 220
+      EndFrequency: 110
+      SineDecay: 10
+      NoiseCutoff: 5000
+      NoiseDecay: 25
+      Crack: 0.7
+      Partials:
+      - 880
+      - 1330
+      - 2110
+      PartialDecay: 6

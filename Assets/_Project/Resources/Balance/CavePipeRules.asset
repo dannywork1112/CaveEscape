@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0da597f627ccf0a1cc0a14d5d8648eca, type: 3}
+  m_Name: CavePipeRules
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.CavePipeRules
+  Sites:
+  - Room: 2
+    Cost: 650
+  - Room: 3
+    Cost: 1000
+  - Room: 4
+    Cost: 1200
+  - Room: 5
+    Cost: 1500
+  - Room: 6
+    Cost: 1500
+  - Room: 7
+    Cost: 1500
+  - Room: 8
+    Cost: 1000
+  - Room: 9
+    Cost: 1550
+  - Room: 10
+    Cost: 1500
+  Reach: 3.2
+  HeightTolerance: 3
+  PadOffset: 1.35
+  KeepClear: 2.4
+  RimWidth: 0.14
+  RimHeight: 0.06
+  GrateHeight: 0.02
+  ColumnGap: 0.1
+  ColumnDiameter: 0.26
+  ColumnAboveCeiling: 0.5
+  BandCount: 3
+  BandStart: 0.5
+  BandSpacing: 0.9
+  BandWidth: 0.38
+  BandThickness: 0.09
+  LightHeight: 1.3
+  LightRange: 6
+  LightIntensity: 1.3
+  LightColor: {r: 0.3, g: 0.85, b: 1, a: 1}
+  MapColor: {r: 0.2, g: 0.85, b: 1, a: 0.9}
+  MapLineWidth: 2
+  MapDotSize: 7
+  PromptOffsetY: 116
+  PromptFontSize: 20
+  HintSeconds: 3
+  InstalledSeconds: 4
+  Off:
+    Color: {r: 0.3, g: 0.33, b: 0.38, a: 1}
+    Smoothness: 0.3
+    Emission: {r: 0, g: 0, b: 0, a: 1}
+    EmissionPower: 0
+  On:
+    Color: {r: 0.08, g: 0.3, b: 0.36, a: 1}
+    Emission: {r: 0.15, g: 0.85, b: 1, a: 1}
+    EmissionPower: 2.2
+    Smoothness: 0.7
+  Grate:
+    Color: {r: 0.07, g: 0.08, b: 0.09, a: 1}
+    Smoothness: 0.2
+    Emission: {r: 0, g: 0, b: 0, a: 1}
+    EmissionPower: 0

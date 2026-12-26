@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41b9d483d89f68c2144d2a141131e818, type: 3}
+  m_Name: UiTheme
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.UiTheme
+  Ink: {r: 0.07, g: 0.06, b: 0.1, a: 1}
+  PanelFill: {r: 0.13, g: 0.11, b: 0.19, a: 0.95}
+  PanelLight: {r: 0.22, g: 0.19, b: 0.32, a: 0.97}
+  PanelDark: {r: 0.09, g: 0.08, b: 0.14, a: 0.97}
+  EdgeDefault: {r: 0.5, g: 0.45, b: 0.72, a: 1}
+  Text: {r: 0.97, g: 0.95, b: 0.9, a: 1}
+  Dim: {r: 0.8, g: 0.78, b: 0.9, a: 1}
+  Accent: {r: 1, g: 0.7, b: 0.2, a: 1}
+  Good: {r: 0.36, g: 0.86, b: 0.5, a: 1}
+  Bad: {r: 1, g: 0.38, b: 0.32, a: 1}
+  Info: {r: 0.34, g: 0.78, b: 1, a: 1}
+  Shadow: {r: 0, g: 0, b: 0, a: 0.4}
+  BarBack: {r: 0.2, g: 0.18, b: 0.28, a: 1}
+  PipLocked: {r: 0.24, g: 0.21, b: 0.33, a: 1}
+  PipEmpty: {r: 0.12, g: 0.1, b: 0.17, a: 1}
+  DisabledEdge: {r: 0.25, g: 0.22, b: 0.33, a: 1}
+  DotEmpty: {r: 0.64, g: 0.6, b: 0.76, a: 0.3}
+  DotEdge: {r: 0.07, g: 0.06, b: 0.1, a: 0.55}
+  BarShineMix: 0.35
+  PipShineMix: 0.4

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df0679fd11ba28be7a5fb37dd2a8da0c, type: 3}
+  m_Name: ChainBuffLook
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.ChainBuffLook
+  Color: {r: 0.25, g: 0.85, b: 1, a: 1}
+  WarnTime: 1.5
+  BlinkSpeed: 14
+  PulseSpeed: 9
+  Emission: 2.5
+  LightRange: 3
+  LightIntensity: 2
+  ShardCount: 5
+  ShardRadius: 0.17
+  ShardSize: 0.035
+  ShardSpeed: 4
+  BarWidth: 320
+  BarHeight: 22
+  BarOffsetY: 130
+  BarFontSize: 24
+  StartFlash: 0.25
+  EndFlash: 0.12
+  StartShake: 0.25

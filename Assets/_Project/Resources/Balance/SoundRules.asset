@@ -1,0 +1,178 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4013d67b637ae82a56049cc00f01044c, type: 3}
+  m_Name: SoundRules
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.SoundRules
+  MasterVolume: 0.8
+  PoolSize: 12
+  MinDistance: 2
+  MaxDistance: 40
+  Seed: 20261220
+  Clang:
+    Seconds: 0.55
+    StartFrequency: 300
+    EndFrequency: 180
+    SineDecay: 20
+    NoiseCutoff: 6000
+    NoiseDecay: 40
+    Crack: 0.9
+    Partials:
+    - 640
+    - 1030
+    - 1690
+    - 2480
+    PartialDecay: 8
+  Boom:
+    Seconds: 0.8
+    StartFrequency: 75
+    EndFrequency: 28
+    SineDecay: 5
+    NoiseCutoff: 500
+    NoiseDecay: 8
+    Crack: 0.3
+    Partials: []
+    PartialDecay: 0
+  Riser:
+    Seconds: 0.6
+    StartFrequency: 180
+    EndFrequency: 900
+    Level: 0.8
+  Burst:
+    Seconds: 0.9
+    StartFrequency: 160
+    EndFrequency: 40
+    SineDecay: 4.5
+    NoiseCutoff: 3500
+    NoiseDecay: 6
+    Crack: 0.9
+    Partials:
+    - 330
+    - 495
+    - 990
+    PartialDecay: 7
+  Rumble:
+    Seconds: 1.4
+    StartFrequency: 48
+    EndFrequency: 28
+    SineDecay: 2.5
+    NoiseCutoff: 260
+    NoiseDecay: 2.2
+    Crack: 0.1
+    Partials: []
+    PartialDecay: 0
+  Power:
+    Seconds: 0.55
+    Notes:
+    - Frequency: 392
+      Start: 0
+    - Frequency: 523.25
+      Start: 0.06
+    - Frequency: 659.25
+      Start: 0.12
+    - Frequency: 783.99
+      Start: 0.18
+    Decay: 6
+    Level: 0.85
+  SwingLight:
+    Seconds: 0.16
+    Low: 500
+    High: 3000
+    Level: 0.7
+  SwingHeavy:
+    Seconds: 0.28
+    Low: 250
+    High: 1800
+    Level: 0.9
+  Pop:
+    Seconds: 0.08
+    Notes:
+    - Frequency: 520
+      Start: 0
+    Decay: 45
+    Level: 0.7
+  Coin:
+    Seconds: 0.3
+    Notes:
+    - Frequency: 1320
+      Start: 0
+    - Frequency: 1980
+      Start: 0.05
+    Decay: 14
+    Level: 0.7
+  Chime:
+    Seconds: 0.9
+    Notes:
+    - Frequency: 659.25
+      Start: 0
+    - Frequency: 880
+      Start: 0.12
+    - Frequency: 1318.5
+      Start: 0.24
+    Decay: 5
+    Level: 0.8
+  Buy:
+    Seconds: 0.35
+    Notes:
+    - Frequency: 523.25
+      Start: 0
+    - Frequency: 783.99
+      Start: 0.09
+    Decay: 9
+    Level: 0.7
+  Deny:
+    Seconds: 0.22
+    Notes:
+    - Frequency: 110
+      Start: 0
+    - Frequency: 104
+      Start: 0
+    Decay: 12
+    Level: 0.7
+  Full:
+    Seconds: 0.3
+    Notes:
+    - Frequency: 440
+      Start: 0
+    - Frequency: 440
+      Start: 0.14
+    Decay: 18
+    Level: 0.6
+  VacuumLoop:
+    Hum:
+    - Frequency: 100
+      Level: 0.5
+    - Frequency: 200
+      Level: 0.28
+    - Frequency: 301
+      Level: 0.14
+    - Frequency: 502
+      Level: 0.07
+    NoiseCutoff: 1800
+    NoiseLevel: 0.55
+    PulseRate: 7
+    PulseDepth: 0.25
+  BlowLoop:
+    Hum:
+    - Frequency: 60
+      Level: 0.1
+    - Frequency: 121
+      Level: 0.05
+    NoiseCutoff: 1200
+    NoiseLevel: 1
+    PulseRate: 5
+    PulseDepth: 0.3
+  CoinInterval: 0.07
+  CoinVolume: 0.35
+  CoinPitch: {x: 0.9, y: 1.25}
+  ChimeVolume: 0.7
+  BuyVolume: 0.6
+  DenyVolume: 0.5

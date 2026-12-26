@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 777d8f2f11104b71851746bce17a8535, type: 3}
+  m_Name: Sword
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.WeaponProfile
+  NameKey: weapon.sword
+  Basic: {fileID: 11400000, guid: 41b6c219cea0c7e17a2e1408c3af1b61, type: 2}
+  Specials:
+  - {fileID: 11400000, guid: 880f602ca5078277278f356b9d7d2fcf, type: 2}
+  UnlockClue: 8
+  Motion: 1
+  SwingSound:
+    Heavy: 0
+    Volume: 0.45
+    Pitch: {x: 1.15, y: 1.35}
+  ViewPrefab: {fileID: 2221237478325306707, guid: fb875aad84a56d845ac1d15c57866868, type: 3}
+  Model:
+    Prefab: {fileID: 8449004803641222730, guid: 635b9c60fe8860a4e9a5ab1a4658720f, type: 3}
+    Material: {fileID: 2100000, guid: 2d90bdf62928553fa5ab1dc7ea238677, type: 2}
+    Position: {x: 0, y: 0.125, z: 0}
+    Rotation: {x: 0, y: 90, z: 0}
+    Scale: 0.45
+    Glows: 1
+    GlowCenter: {x: 0, y: 0.52, z: 0}
+  HeldModel:
+  - Name: "\uC190"
+    Position: {x: 0, y: 0.02, z: 0}
+    Scale: {x: 0.09, y: 0.09, z: 0.09}
+    Color: {r: 0.93, g: 0.74, b: 0.6, a: 1}
+    Glows: 0

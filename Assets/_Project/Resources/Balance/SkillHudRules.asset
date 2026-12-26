@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a97e82bc107b87610174f4f9fa3470c, type: 3}
+  m_Name: SkillHudRules
+  m_EditorClassIdentifier: Assembly-CSharp::BoxStress.SkillHudRules
+  SmashBarSize: {x: 420, y: 26}
+  BarOffsetY: 130
+  SmashBarBack: {r: 0.16, g: 0.14, b: 0.22, a: 1}
+  ResultOffsetY: 112
+  SmashHit: "\uac15\ud0c0!"
+  SmashMiss: "\ube57\ub098\uac10"
+  ResultFontSize: 26
+  ChargeBarSize: {x: 300, y: 22}
+  ChargeShake: 2
+  ChargeShakeSpeed: 60
+  ChargeFontSize: 22
+  RagePulseSpeed: 18
+  RagePulseColor: {r: 1, g: 0.65, b: 0.55, a: 1}
+  RagePulseAmount: 0.6
+  RageJitter: 3
+  ComboShowFrom: 0.5
+  ComboLow: {r: 0.35, g: 0.6, b: 1, a: 1}
+  ComboMid: {r: 1, g: 0.85, b: 0.25, a: 1}
+  ArcSize: 128
+  RageJitterSpeed: {x: 70, y: 83}
+  SmashBarEdge: 4
+  SmashBarOutline: 2
+  NeedleWidth: 6
+  NeedleOutline: 2
+  NeedleOvershoot: 8
+  ChargeMarkWidth: 3
+  ChargeMarkOvershoot: 4
+  ChargeLabelOffset: 28
+  ChargeLabelHeight: 26
+  ComboMidAt: 0.33333334
+  ComboHighAt: 0.6666667
+  ArcTrack: {fileID: 2800000, guid: 0d84a3b7c5e149f2a6b3d8e1c7f40a95, type: 3}
+  ArcFill: {fileID: 2800000, guid: 6b1f0c2d9a4e47d3b8e5a7c1f2d90e41, type: 3}
+  ArcFrames: 100
+  ArcColumns: 10
+  ChainLabelPadding: 6
+  ChainLabelGap: 4
